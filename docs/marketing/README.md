@@ -9,6 +9,7 @@
 | [youtube.md](youtube.md) | Рубрикатор YouTube и пайплайн выпуска |
 | [content-offers.md](content-offers.md) | Контентные офферы (лид-магниты) первой волны и пайплайн |
 | [outbound.md](outbound.md) | Outbound по аккаунтам: списки, последовательность, пайплайн |
+| [outbound-sequences.md](outbound-sequences.md) | Тексты (EN): тёплая сеть и founding, интро адвайзера, холодные 3 касания, follow-up после предложения |
 | [partnerships-events.md](partnerships-events.md) | Партнёры, ивенты, пайплайн |
 | [funnel-math.md](funnel-math.md) | Обратный расчёт воронки |
 

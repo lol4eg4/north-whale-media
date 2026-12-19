@@ -8,3 +8,4 @@
 |---|---|
 | [legal-and-tax.md](legal-and-tax.md) | Юрлицо в free zone, стоимость, налоги, реклама в ОАЭ |
 | [contracts-payments.md](contracts-payments.md) | MSA + SOW, оплаты, валюты, данные клиентов |
+| [sow-strategy-sprint-template.md](sow-strategy-sprint-template.md) | Черновик SOW на Strategy Sprint (EN) с вопросами юристу и полями USDT-инвойса |
