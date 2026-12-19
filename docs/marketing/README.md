@@ -6,6 +6,11 @@
 
 | Файл | Что внутри |
 |---|---|
+| [funnel-system.md](funnel-system.md) | **Рабочая воронка целиком**: карта от просмотра до оплаты, что готово, кто делает, порядок запуска |
+| [youtube-first-8-scripts.md](youtube-first-8-scripts.md) | Сценарии первых 8 видео (EN) и чек-лист съёмки |
+| [content-system.md](content-system.md) | Контент-система: одно видео → все соцсети, недельный цикл, шаблоны, метрики, план LinkedIn на 4 недели |
+| [lead-magnets/](lead-magnets/mena-market-entry-playbook.md) | Три лид-магнита (EN): [MENA Playbook](lead-magnets/mena-market-entry-playbook.md), [Growth Formula Calculator](lead-magnets/growth-formula-calculator.md), [Funnel Audit Template](lead-magnets/funnel-audit-template.md) |
+| [quiz-and-nurture.md](quiz-and-nurture.md) | Квиз из 6 вопросов с правилами, страница благодарности, письма, nurture email и WhatsApp (EN) |
 | [youtube.md](youtube.md) | Рубрикатор YouTube и пайплайн выпуска |
 | [content-offers.md](content-offers.md) | Контентные офферы (лид-магниты) первой волны и пайплайн |
 | [outbound.md](outbound.md) | Outbound по аккаунтам: списки, последовательность, пайплайн |
