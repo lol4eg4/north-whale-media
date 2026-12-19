@@ -31,3 +31,15 @@
 | 9 | Название ролей | Product lead, Growth marketer | продакт-менеджер, маркетолог |
 | 10 | Юрлицо | Part of North Whale Holdings | договор и инвойс с компании в ОАЭ, пока через AlfaCatalyst |
 | 11 | Лид-магниты | MENA checklist, 30-enquiry audit, 4 брифа | первая волна: MENA Market Entry Playbook 2027, Real Estate Lead Gen Playbook, Growth Formula Calculator, Meta + Snap + Google Ads Playbook for GCC, Fintech / SaaS Go-to-MENA Checklist, Funnel Audit Template, Ramadan & White Friday Campaign Playbook |
+
+## Решения владельца 19 декабря 2026
+
+По расхождениям выше владелец решил ([ревью](../review/2026-12-18-docs-review.md#решения-владельца-19-декабря-2026)); правки на сайте — задача [С-11](../roadmap/packaging-sprint.md):
+
+- **1. Рынки** — только ОАЭ и Саудовская Аравия; остальной GCC — «по запросу»; Канаду и Австралию (и время Toronto, Sydney в подвале) убрать. Фокус — MENA.
+- **2. Срок System Build** — 6–10 недель; «3 or 6 months» убрать.
+- **4. Что клиент уносит с сессии** — пользу: одностраничник с рекомендациями команды, но не полноценную стратегию. Обещание сайта «one-page action plan» этому соответствует.
+- **6. CEO** — оставить просто «Forbes», без номинации Blockchain; лицо бренда — вся команда. Первые ролики снимают Roman (COO) и Shan (продакт).
+- **10. Юрлицо** — счета выставляет компания на Сейшелах, оплата в USDT. Что писать в подвале вместо «Part of North Whale Holdings» — решается в С-11.
+
+Не решено: 3, 5, 7 (логотипы, в том числе King’s Casino — С-10), 8, 9, 11.

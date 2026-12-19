@@ -51,6 +51,25 @@
 9. **Арабский для Саудовской Аравии.** Рекомендация: до июля найти партнёра или фрилансера с арабским для сессий в KSA; иначе вход переносим на Q4.
 10. **USDT.** Рекомендация: не принимать в 2027 без отдельного заключения консультанта.
 
+## Решения владельца 19 декабря 2026
+
+Ответы владельца — его комментарии к пунктам выше, дословно. Где ответ расходится с рекомендацией, действует ответ. Роадмап и разделы обновлены 19 декабря.
+
+| # | Ответ владельца | Что это значит | Где изменено |
+|---|---|---|---|
+| 1 | «Пока через USDT / юр лицо на сейшелах. в ОАЭ все платят криптой, это нормально» | Расходится с рекомендацией. Деньги принимает компания на Сейшелах, в USDT; AlfaCatalyst не используем | [С-03, С-04 → P1, С-05, С-02](../roadmap/packaging-sprint.md), [риски](../roadmap/risks.md), [contracts-payments](../ops/contracts-payments.md), [legal-and-tax](../ops/legal-and-tax.md), [offers](../offers/README.md) |
+| 2 | «Если успеваем то да, либо уже после праздников»; уточнение 19 декабря — праздники это Рамадан и Ид | Founding-волна 5–16 января, если 9 января готовы приём USDT, founding-SOW и инструменты сессии; иначе — с ~15 марта | [С-07, С-26](../roadmap/packaging-sprint.md), [фазы](../roadmap/phases-and-gates.md), [риски](../roadmap/risks.md) |
+| 3 | «Выплаты будем обсуждать когда запустим все процессы и пойдут первые продажи (скорее всего будет фикса + kpi бонусы)» | Расходится с рекомендацией: цифр к 30 января не будет. Модель — с прибылью до выплат | [Ф-27](../roadmap/phases-and-gates.md), [С-29](../roadmap/packaging-sprint.md), [P&L](../finance/pnl-2027.md), [roles-kpi](../team/roles-kpi.md), [README](../README.md) |
+| 4 | «Оставим просто Forbes, лицо бренда это вся наша команда; Первые ролики будут снимать Roman (COO) & Shan (product manager)» | На сайте — «Forbes» без номинации Blockchain; лицо бренда — команда; в кадре первых видео — Roman и Shan. О логотипах (в том числе King’s Casino) ответа нет — остаются в С-10 | [С-11, С-15](../roadmap/packaging-sprint.md), [positioning](../strategy/positioning.md), [business-model](../strategy/business-model.md), [youtube](../marketing/youtube.md), [packaging-todo](../brand/packaging-todo.md) |
+| 5 | «Делаем (Фокус MENA. фокус изначально здесь)» | Как в рекомендации: ОАЭ и Саудовская Аравия, GCC «по запросу», без Канады и Австралии | [С-11](../roadmap/packaging-sprint.md), [packaging-todo](../brand/packaging-todo.md) |
+| 6 | «Отлично. Нужно сформировать офферы» | Как в рекомендации. Starter $10K — 2 недели, Pro $15K — 3–4 недели, билд — 6–10 недель; полный состав офферов собирает продакт | [С-08](../roadmap/packaging-sprint.md), [offers](../offers/README.md), [strategy-sprint](../offers/strategy-sprint.md), [system-build](../offers/system-build.md), [delivery](../delivery/strategy-sprint.md) |
+| 7 | «Пользу! Одностраничник с рекомендациями от нашей команды (но не полноценную стратегию)» | Расходится с рекомендацией: не только диагноз, а рекомендации команды; полноценная стратегия — платная | [С-09, С-11](../roadmap/packaging-sprint.md), [growth-session](../offers/growth-session.md), [пайплайн сессии](../sales/growth-session-pipeline.md) |
+| 8 | «Разберемся по ходу» | Предложения по гейтам не приняты: критерии — как в документе, фаза 2 — 20+ сессий | [гейты](../roadmap/phases-and-gates.md#гейты), [С-21](../roadmap/packaging-sprint.md) |
+| 9 | «Пока Английский в приоритете на 2027» | Расходится с рекомендацией: арабский не ищем, в Саудовской Аравии работаем на английском | [Ф-16](../roadmap/phases-and-gates.md), [риски](../roadmap/risks.md), [market-icp](../strategy/market-icp.md), [business-model](../strategy/business-model.md) |
+| 10 | «ПРИНИМАТЬ! Только его и принимаем. Это всем выгодно» | Расходится с рекомендацией: принимаем только USDT. Новый риск «Оплата только в USDT»; учёт и налоги USDT — в вопросе консультанту | [С-02, С-03](../roadmap/packaging-sprint.md), [риски](../roadmap/risks.md), [KPI-дашборд](../roadmap/kpi-dashboard.md), [contracts-payments](../ops/contracts-payments.md) |
+
+В списке «Открытые вопросы README» ниже вопросы 1, 10, 11, 12, 17 и пункты 26.1, 26.2, 26.4, 26.6 закрыты этими решениями; рекомендации к ним оставлены для истории.
+
 ## Детали по разделам
 
 ### Стратегия — [strategy/](../strategy/README.md)
